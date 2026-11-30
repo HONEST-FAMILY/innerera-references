@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>이너에라 — Thorne(BUCK) 세로 광고 그대로 따라 하기</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root { --ink: #1d1a1b; --cream: #f5f3ef; --line: #e2ddd6; --mute: #85807b; --accent: #c8102e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; word-break: keep-all; -webkit-font-smoothing: antialiased; }
+.wrap { width: min(1100px, calc(100% - 40px)); margin: 0 auto; padding: 48px 0 80px; }
+.eye { font-size: 13px; letter-spacing: .22em; color: var(--accent); font-weight: 600; }
+h1 { margin: 10px 0 8px; font-size: clamp(25px, 4vw, 36px); letter-spacing: -.02em; line-height: 1.3; }
+.lead { margin: 0; color: #55504c; font-size: 16px; line-height: 1.7; }
+.vids { display: grid; grid-template-columns: minmax(260px, 360px) minmax(300px, 1fr); gap: 32px; margin-top: 32px; align-items: start; }
+.cap { font-size: 14px; font-weight: 700; margin: 0 0 10px; }
+.phone { background: #111; border-radius: 30px; padding: 9px; }
+.phone video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; background: #000; }
+.sbs { background: #111; border-radius: 18px; padding: 8px; }
+.sbs video { display: block; width: 100%; aspect-ratio: 1096 / 960; border-radius: 12px; background: #000; }
+.sbs .lbl { display: flex; justify-content: space-around; color: #ddd; font-size: 13px; padding: 6px 0 2px; }
+.dl { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; justify-content: center; height: 42px; padding: 0 18px; border-radius: 21px; font-size: 14px; font-weight: 600; text-decoration: none; border: 1px solid var(--ink); color: var(--ink); background: #fff; }
+.btn.fill { background: var(--ink); color: #fff; }
+h2 { font-size: 20px; margin: 0 0 14px; letter-spacing: -.01em; }
+.box { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px 26px; margin-top: 22px; }
+ul.pt, ol.pt { margin: 0; padding-left: 20px; line-height: 1.75; font-size: 15px; color: #3a3532; }
+ul.pt li + li, ol.pt li + li { margin-top: 5px; }
+.rounds { display: grid; gap: 12px; }
+.round { border-left: 3px solid var(--ink); padding: 4px 0 4px 14px; }
+.round b { display: block; font-size: 15px; margin-bottom: 2px; }
+.round span { font-size: 14px; color: #4a4542; line-height: 1.7; }
+.cmpimg { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); margin-top: 6px; }
+.small { font-size: 13px; color: var(--mute); line-height: 1.65; margin-top: 10px; }
+table.num { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.num td, table.num th { border-top: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+table.num th { color: var(--mute); font-weight: 600; }
+@media (max-width: 760px) {
+  .vids { grid-template-columns: 1fr; }
+  .phone { max-width: 340px; margin: 0 auto; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eye">INNER:ERA · REFERENCE COPY STUDY</div>
+  <h1>Thorne 세로 광고(BUCK 제작) — 그대로 따라 하기 연습판</h1>
+  <p class="lead">시안 3이 레퍼런스보다 왜 C급으로 보였는지 먼저 따져 보고, 레퍼런스를 프레임 단위로 재서 장면·배치·글자·움직임·박자를 그대로 따라 만든 15초 연습판입니다. 문구는 레퍼런스 영어 그대로 두고, 제품 사진과 마지막 로고만 이너에라로 바꿨습니다. 광고로 쓰는 판이 아니라 <b>같은 수준까지 만들 수 있는지</b> 확인하는 판입니다.</p>
+
+  <div class="vids">
+    <div>
+      <p class="cap">따라 만든 영상 (소리 있음)</p>
+      <div class="phone">
+        <video id="v" src="innerera_thorne_copy.mp4" poster="poster.jpg" controls playsinline muted autoplay loop preload="auto"></video>
+      </div>
+      <div class="dl">
+        <a class="btn fill" href="innerera_thorne_copy.mp4" download>영상 받기 (MP4)</a>
+        <a class="btn" href="#" id="snd">소리 켜고 처음부터</a>
+      </div>
+    </div>
+    <div>
+      <p class="cap">레퍼런스와 나란히 (같은 프레임, 소리 없음)</p>
+      <div class="sbs">
+        <video id="s" src="side_by_side.mp4" controls playsinline muted autoplay loop preload="auto"></video>
+        <div class="lbl"><span>왼쪽 · Thorne 레퍼런스</span><span>오른쪽 · 따라 만든 판</span></div>
+      </div>
+      <div class="dl">
+        <a class="btn" href="#" id="sync">두 영상 처음부터 같이</a>
+        <a class="btn" href="innerera_thorne_copy_source.zip" download>편집 원본 받기</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>시안 3이 C급으로 보인 이유</h2>
+    <ol class="pt">
+      <li><b>사진이 한 묶음이 아니었습니다.</b> 레퍼런스는 같은 빛·같은 각도(위에서 내려다본 항공 사진과 접사)·낮은 채도로 맞춘 한 묶음이고, 사진 칸 11곳 중 8곳은 실제로 움직이는 영상입니다. 시안 3은 무료 원료 사진·흰 바탕 상품 사진·작은 공장 사진을 섞어 빛·각도·선명도가 모두 달랐습니다.</li>
+      <li><b>바탕에 색을 깔았습니다.</b> 레퍼런스 바탕은 거의 검정(#040508)과 오프화이트(#F5F3EF) 두 가지뿐이고 색은 사진에서만 나옵니다. 시안 3은 와인색·크림슨 면이 화면의 76~91%를 덮었습니다.</li>
+      <li><b>글이 사양 목록이었습니다.</b> 레퍼런스 15초는 문장 하나입니다. 시안 3은 주장 7개·인증 코드 4개·학교 이름·포장 규격까지 넣어 글자 크기가 11가지로 쪼개졌습니다.</li>
+      <li><b>움직임이 템플릿 기본값이었습니다.</b> 레퍼런스는 장면이 바뀌기 직전에 가장 빠르게 움직이다 잘리고(다음 장면은 감속하며 시작), 글자는 제자리에서 가는 획 → 굵은 획으로 1~3프레임 만에 바뀝니다. 시안 3은 글자가 아래에서 밀려 올라오고, 거의 멈춘 상태에서 장면이 바뀌었습니다.</li>
+      <li><b>1초 60장이라 매끈하기만 했습니다.</b> 레퍼런스는 1초 24장(23.976)이고 잔상이 없습니다.</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <h2>따라 하면서 맞춘 것 (잰 값)</h2>
+    <table class="num">
+      <tr><th>항목</th><th>레퍼런스</th><th>따라 만든 판</th></tr>
+      <tr><td>규격</td><td>1080×1920 · 23.976fps · 15초 · 잔상 없음</td><td>같음</td></tr>
+      <tr><td>장면 바뀌는 프레임</td><td>37 · 82 · 129 · 185 · 221 · 254 · 287 · 318</td><td>같음</td></tr>
+      <tr><td>바탕색</td><td>#040508 · #F5F3EF · #F6F6F1</td><td>같음</td></tr>
+      <tr><td>글꼴</td><td>Visuelt Pro (유료)</td><td>DM Sans (무료, 후보 15종 중 글자 폭·획 굵기가 가장 가까움)</td></tr>
+      <tr><td>글자 나타남·사라짐</td><td>단어마다 가는 획 → 보통 → 굵은 획, 퇴장 2~3프레임 전 역순</td><td>단어 17개 모두 같은 프레임에 같은 순서</td></tr>
+      <tr><td>글자 위치</td><td>프레임마다 잰 잉크 상자</td><td>차이 1~5px</td></tr>
+      <tr><td>사진 칸 위치·크기</td><td>프레임마다 잰 창 상자</td><td>겹침 97~98%</td></tr>
+      <tr><td>사진 속 흐름</td><td>1장면 1.77px/프레임, 2장면 위로 −1.6, 3장면 +1.05</td><td>1.80 · −1.63 · +1.00</td></tr>
+    </table>
+  </div>
+
+  <div class="box" id="rounds">
+    <h2>핑퐁 기록</h2>
+    <div class="rounds">
+      <div class="round"><b>0회차 · 진단</b><span>시안 3과 레퍼런스를 같은 시각으로 나란히 놓고 따로 맡긴 검토자가 C급 이유와 고칠 순서를 정리(위 5가지).</span></div>
+      <div class="round"><b>1회차 · 그대로 따라 만들기 → 비평 B−</b><span>레퍼런스 362프레임을 모두 재서 장면 9개의 사진 칸·글자 위치를 프레임 번호 표로 옮김. 비평: 움직임·글자는 A, 사진은 C+. 보라 거품이 평평한 사각형, 제품 사진이 너무 밝음, 부두 영상이 다른 영상처럼 보이고 땅이 반대로 흐름, 사진 잔결이 2~7배 거침, 느린 흐름이 1픽셀씩 끊김.</span></div>
+      <div class="round"><b>2회차 · 고친 판 → 비평 B</b><span>거품에 산호빛, 제품 사진 다시 렌더, 부두는 땅이 아래로 흐르고 사람이 위로 걷게 나눔, 사진 잔결 맞춤, 소수점 단위 이동, 끝 화면 좁힘·컷. 비평: 장면 1·2·3·7·8·9는 같은 급, 4·5·6에 합성 티 4개(흑백판 이음매, 바닥 이음매, 굳은 사람, 바위 좌우 반대).</span></div>
+      <div class="round"><b>3회차 · 다시 고친 판 → 비평 B+</b><span>흑백판 한 장으로, 이음매 없는 바닥, 바위 왼쪽, 배경 어둡게, 달리는 사람 위치. 비평: 15초 중 13.7초는 같은 급, 부두를 걷는 사람(1.4초)만 합성으로 보임. 마지막으로 사람 크기·그림자 모양·걸음 흔들림, 'nature' 글자 아래 어둡게, 2장면 사진 오르는 속도를 레퍼런스 실측값으로, 하늘·띠 색을 고쳐 지금 판이 됨.</span></div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>아직 레퍼런스와 다른 것</h2>
+    <ul class="pt" id="gaps">
+      <li>사진은 레퍼런스 원본이 아니라 비슷한 무료 사진·무료 영상과, 맞는 사진이 없는 칸은 이 PC에서 만든 그림으로 채우고 레퍼런스 색에 맞춰 보정했습니다. 내용은 같은 계열이지만 똑같지는 않습니다.</li>
+      <li>레퍼런스는 사진 칸 일부가 실제 움직이는 영상입니다. 따라 만든 판에서 실제 영상은 4·5장면 거품뿐이고, 3장면 가루와 6장면 부두를 걷는 사람은 정지 그림을 움직인 것이라 가까이 보면 다릅니다.</li>
+      <li>2장면 왼쪽 띠는 레퍼런스가 빙하 항공 사진, 우리는 해변 항공 사진입니다.</li>
+      <li>끝 화면: 레퍼런스는 마지막 0.7초에 심볼 하나로 바뀌지만, 이너에라는 공식 심볼이 없어 같은 로고를 조금 작게 잘라 보여 줍니다.</li>
+      <li>레퍼런스 그대로라 인스타그램 아래 가림 영역(화면 아래 35%)에 글자가 들어가 있습니다. 실제 광고판에서는 우리 기준대로 올립니다.</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>쓴 소재와 출처</h2>
+    <ul class="pt" id="credits">
+      <li>사진(위키미디어 공용, 출처 표기): 1장면 모래 띠 — Sisters.seamless 'Rippled wavy beach sand seamless ground texture'(CC0) · 2장면 왼쪽 띠 — Lance Asper 'Ocean waves drone view of Palm Coast beach'(CC0) · 2장면 가운데 띠 — Hal Gatewood 'Wave washing on beach'(CC0) · 4장면 모래 띠 — Great Sand Dunes National Park and Preserve 'Reversing Dunes'(퍼블릭 도메인) · 7장면 붉은 흙 띠 — Mzgoul 'Footprints on Wadi Rum sand'(CC BY-SA 3.0)</li>
+      <li>영상(Mixkit 무료 상업용 허락): 4장면 보라 거품·5장면 배경 — 'Close-up view of a bubbling red liquid'(#3851)을 레퍼런스 색으로 보정</li>
+      <li>레퍼런스와 같은 사진이 무료로 없는 칸(2장면 오른쪽 띠, 3장면 가루, 4장면 흑백판, 5장면 바위, 6장면 부두·인물·모래언덕, 7장면 풀·달리는 사람)은 이 PC에서 만든 그림으로 채웠습니다. 실제 광고에 쓸 때는 촬영 또는 유료 스톡으로 바꿉니다.</li>
+      <li>5장면 제품 사진은 이너에라 상자·스틱 인쇄 도안을 실제 크기 3D로 렌더한 것이고, 글꼴은 무료 상업용 DM Sans(OFL)입니다.</li>
+    </ul>
+    <p class="small">레퍼런스 영상은 비교용으로만 나란히 보여 주며 소리는 넣지 않았습니다. 배경음은 이 영상을 위해 새로 합성한 소리입니다.</p>
+  </div>
+</main>
+<script>
+(function () {
+  var v = document.getElementById('v'), s = document.getElementById('s');
+  document.getElementById('snd').addEventListener('click', function (e) { e.preventDefault(); v.muted = false; v.currentTime = 0; v.play(); });
+  document.getElementById('sync').addEventListener('click', function (e) { e.preventDefault(); s.currentTime = 0; v.currentTime = 0; s.play(); v.play(); });
+})();
+</script>
+<script src="https://honest-family.github.io/feedback-pin-kit/hf-feedback.js" data-key="fb_htmzupj5u6ugqhk94c08rkab" data-top="16" data-invite data-cursor-hint defer></script>
+</body>
+</html>
