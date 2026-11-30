@@ -585,8 +585,7 @@ body:has(.sl-photo.is-on) .gnb:not(.is-scrolled) { background: rgba(255, 255, 25
 .m5-aio-p b { font-family: var(--font-point); font-size: 25px; font-weight: 700; color: var(--crimson); }
 .m5-aio-p span { font-size: 14px; color: #66656b; }
 
-.m5-feed-id { display: inline-flex; align-items: center; gap: 8px; text-transform: none; letter-spacing: .06em; transition: color .25s ease; }
-.m5-feed-id:hover { color: var(--wine); }
+.m5-feed-id { display: inline-flex; align-items: center; gap: 8px; text-transform: none; letter-spacing: .06em; }
 .m5-feed-g { margin-top: 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .m5-t { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; aspect-ratio: 1; padding: 10%; overflow: hidden; border-radius: 16px; text-align: center; }
 .m5-t b { font-weight: 400; }
@@ -598,12 +597,9 @@ body:has(.sl-photo.is-on) .gnb:not(.is-scrolled) { background: rgba(255, 255, 25
 .m5-t-l { background: #f5f6f7; }
 .m5-t-l b { font-family: var(--en); font-size: clamp(18px, 1.9vw, 27px); line-height: 1.35; letter-spacing: .1em; color: var(--ink); }
 .m5-t-ph { padding: 0; background: #efedee; }
-.m5-t-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+.m5-t-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .m5-t-ph::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 42%; background: linear-gradient(180deg, rgba(20, 16, 18, 0) 0%, rgba(20, 16, 18, .42) 100%); pointer-events: none; }
 .m5-t-ph span { position: absolute; z-index: 1; left: 18px; bottom: 16px; font-family: var(--en); font-size: 15px; letter-spacing: .1em; color: #fff; }
-.m5-t:hover img { transform: scale(1.05); }
-.m5-t-w, .m5-t-r, .m5-t-l { transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
-.m5-t-w:hover, .m5-t-r:hover, .m5-t-l:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(30, 20, 26, .08); }
 
 .m5-stats { margin-top: 40px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .m5-stats li { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 30px 12px 26px; text-align: center; }
