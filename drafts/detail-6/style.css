@@ -24,7 +24,7 @@ h2 { font-size: 56px; }
 .txt { font-size: 27px; line-height: 1.8; letter-spacing: -.01em; color: var(--sub); }
 
 .s01 { background: var(--cream); padding: 96px 60px 130px; }
-.s01 .logo { width: 250px; height: auto; margin: 0 auto 72px; }
+.s01 .logo { width: 265px; height: auto; margin: 0 auto 72px; }
 .s01 h1 { font-size: 56px; font-weight: 500; }
 .s01 h1 b { display: block; font-weight: 700; }
 .s01 h1 em { font-style: normal; color: var(--red); }
@@ -160,4 +160,4 @@ h2 { font-size: 56px; }
 .s12 .slogan span { display: block; font-weight: 600; letter-spacing: .14em; }
 .kv { width: 600px; height: 940px; margin: 80px auto 0; border-radius: 300px 300px 0 0; overflow: hidden; }
 .kv img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-.s12 .logo { width: 220px; height: auto; margin: 90px auto 0; }
+.s12 .logo { width: 233px; height: auto; margin: 90px auto 0; }
