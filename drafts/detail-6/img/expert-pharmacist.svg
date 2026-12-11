@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560">
+<circle cx="280" cy="280" r="277" fill="#F0DCDE" stroke="#D12C4A" stroke-width="3"/>
+<circle cx="280" cy="280" r="250" fill="none" stroke="#D12C4A" stroke-opacity=".35" stroke-width="2"/>
+<text x="280" y="252" text-anchor="middle" font-family="Pretendard Variable, Pretendard, Malgun Gothic, sans-serif" font-size="44" font-weight="600" letter-spacing="7" fill="#D12C4A">PHARMACIST</text>
+<text x="280" y="352" text-anchor="middle" font-family="Pretendard Variable, Pretendard, Malgun Gothic, sans-serif" font-size="76" font-weight="700" fill="#2A1A1D">약사</text>
+</svg>
