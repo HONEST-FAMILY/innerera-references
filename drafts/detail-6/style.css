@@ -1,10 +1,10 @@
 :root {
-  --red: #D12C4A;
-  --red-deep: #BC273B;
-  --cream: #FCF4DF;
-  --blush: #F0DCDE;
-  --pink: #E583B4;
-  --yellow: #F8DE4B;
+  --red: #E0004D;
+  --red-deep: #C8102E;
+  --cream: #F1E6B2;
+  --blush: #F5DADF;
+  --pink: #F57EB6;
+  --yellow: #FEDB00;
   --ink: #2A1A1D;
   --sub: #6B5A5D;
   --line: rgba(42, 26, 29, .14);
@@ -67,7 +67,7 @@ h2 { font-size: 56px; }
 .cmp figcaption span { display: block; margin-top: 8px; font-size: 24px; color: var(--sub); }
 .cmp.b figcaption b { color: var(--red); }
 .names { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 20px; }
-.names li { padding: 4px 16px; border: 1px solid rgba(209, 44, 74, .45); border-radius: 30px; font-size: 26px; color: var(--red); }
+.names li { padding: 4px 16px; border: 1px solid rgba(224, 0, 77, .45); border-radius: 30px; font-size: 26px; color: var(--red); }
 .arrow { width: 100px; padding-top: 108px; display: flex; justify-content: center; }
 .arrow svg { width: 56px; height: 56px; }
 .gif { width: 1000px; margin-top: 90px; }
@@ -78,8 +78,8 @@ h2 { font-size: 56px; }
 .s05 { background: var(--red); padding: 140px 80px; }
 .s05 .eq { display: inline-block; padding: 10px 26px; border-radius: 40px; background: var(--yellow); font-size: 26px; font-weight: 700; letter-spacing: .01em; color: var(--red-deep); }
 .s05 h2 { margin: 34px 0 80px; color: var(--cream); }
-.values { list-style: none; text-align: left; border-top: 1px solid rgba(252, 244, 223, .4); }
-.values li { display: flex; align-items: center; padding: 50px 0 50px 10px; border-bottom: 1px solid rgba(252, 244, 223, .4); color: var(--cream); }
+.values { list-style: none; text-align: left; border-top: 1px solid rgba(241, 230, 178, .4); }
+.values li { display: flex; align-items: center; padding: 50px 0 50px 10px; border-bottom: 1px solid rgba(241, 230, 178, .4); color: var(--cream); }
 .values .num { flex: none; width: 220px; font-size: 150px; font-weight: 300; line-height: 1; letter-spacing: -.04em; }
 .values .v { font-size: 40px; font-weight: 700; letter-spacing: .01em; }
 .values .ing { margin-top: 12px; font-size: 27px; font-weight: 500; }
@@ -123,7 +123,7 @@ h2 { font-size: 56px; }
 .s09 .sub { margin-top: 22px; font-size: 30px; color: var(--sub); }
 .checks { list-style: none; width: 840px; margin: 70px auto 0; text-align: left; border-top: 1px solid var(--line); }
 .checks li { display: flex; align-items: center; padding: 30px 8px; border-bottom: 1px solid var(--line); font-size: 28px; line-height: 1.5; color: var(--ink); }
-.checks i { flex: none; width: 40px; height: 40px; margin-right: 22px; border-radius: 8px; background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23FCF4DF' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 28px no-repeat; }
+.checks i { flex: none; width: 40px; height: 40px; margin-right: 22px; border-radius: 8px; background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%23F1E6B2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 28px no-repeat; }
 .checks .n { flex: none; width: 34px; font-weight: 700; color: var(--red); }
 
 .s10 { background: var(--cream); }
@@ -140,7 +140,7 @@ h2 { font-size: 56px; }
 .ex blockquote { font-family: var(--serif); font-size: 36px; font-weight: 500; line-height: 1.58; letter-spacing: -.03em; color: var(--ink); }
 .ex blockquote em { font-style: normal; white-space: nowrap; color: var(--red); }
 .ex .who { margin-top: 20px; font-size: 24px; font-weight: 600; color: var(--sub); }
-.ex .qa { margin-top: 44px; padding: 46px 52px; border-radius: 22px; background: rgba(255, 255, 255, .75); border: 1px solid rgba(209, 44, 74, .14); }
+.ex .qa { margin-top: 44px; padding: 46px 52px; border-radius: 22px; background: rgba(255, 255, 255, .75); border: 1px solid rgba(224, 0, 77, .14); }
 .ex .qa dt { font-size: 28px; font-weight: 700; line-height: 1.5; color: var(--ink); }
 .ex .qa dt b { margin-right: 10px; color: var(--red); }
 .ex .qa dd { margin-top: 12px; font-size: 26px; line-height: 1.75; color: var(--sub); }
