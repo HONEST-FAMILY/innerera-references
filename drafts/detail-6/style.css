@@ -139,7 +139,9 @@ h2 { font-size: 56px; }
 .ex .ph img { width: 100%; height: 100%; object-fit: cover; }
 .ex blockquote { font-family: var(--serif); font-size: 36px; font-weight: 500; line-height: 1.58; letter-spacing: -.03em; color: var(--ink); }
 .ex blockquote em { font-style: normal; white-space: nowrap; color: var(--red); }
-.ex .who { margin-top: 20px; font-size: 24px; font-weight: 600; color: var(--sub); }
+.ex .who { margin-top: 18px; font-size: 28px; font-weight: 600; line-height: 1.4; letter-spacing: -.02em; color: var(--sub); }
+.ex .who b { margin-left: 6px; font-size: 36px; font-weight: 700; color: var(--ink); }
+.ex .who span { display: block; font-size: 24px; font-weight: 500; }
 .ex .qa { margin-top: 44px; padding: 46px 52px; border-radius: 22px; background: rgba(255, 255, 255, .75); border: 1px solid rgba(224, 0, 77, .14); }
 .ex .qa dt { font-size: 28px; font-weight: 700; line-height: 1.5; color: var(--ink); }
 .ex .qa dt b { margin-right: 10px; color: var(--red); }
