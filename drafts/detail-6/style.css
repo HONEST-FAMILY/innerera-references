@@ -23,19 +23,18 @@ h1, h2 { font-weight: 700; line-height: 1.36; letter-spacing: -.03em; color: var
 h2 { font-size: 56px; }
 .txt { font-size: 27px; line-height: 1.8; letter-spacing: -.01em; color: var(--sub); }
 
-.s01 { background: var(--cream); padding: 96px 60px 130px; }
-.s01 .logo { width: 257px; height: auto; margin: 0 auto 72px; }
+.s01 { height: 1720px; padding: 84px 60px 0; background: #F3E8D6; }
+.s01 > * { position: relative; z-index: 1; }
+.s01 .hero-bg { position: absolute; z-index: 0; top: 0; left: 0; width: 1000px; height: auto; }
+.s01 .logo { width: 210px; height: auto; margin: 0 auto 50px; }
 .s01 h1 { font-size: 56px; font-weight: 500; }
 .s01 h1 b { display: block; font-weight: 700; }
 .s01 h1 em { font-style: normal; color: var(--red); }
-.s01 .tags { margin-top: 30px; font-size: 28px; font-weight: 500; letter-spacing: .02em; color: var(--red); }
-.hero-pic { width: 640px; margin: 64px auto 0; border-radius: 320px 320px 0 0; overflow: hidden; }
-.hero-pic img { width: 100%; height: auto; }
-.badges { position: relative; list-style: none; display: flex; justify-content: center; gap: 30px; margin-top: -118px; }
-.badges li { width: 236px; height: 236px; border-radius: 50%; background: var(--cream); border: 2px solid var(--red); display: flex; flex-direction: column; align-items: center; justify-content: center; }
-.badges i { font-style: normal; font-size: 22px; font-weight: 600; letter-spacing: .12em; color: var(--red); margin-bottom: 6px; }
-.badges b { font-size: 44px; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; color: var(--red); }
-.badges span { margin-top: 8px; font-size: 24px; font-weight: 500; color: var(--ink); }
+.s01 .tags { margin-top: 24px; font-size: 30px; font-weight: 500; letter-spacing: .02em; color: var(--red); }
+.badges { position: absolute; left: 0; right: 0; bottom: 104px; list-style: none; display: flex; justify-content: center; gap: 30px; }
+.badges li { width: 236px; height: 236px; border-radius: 50%; background: rgba(245, 218, 223, .96); border: 2px solid var(--pink); box-shadow: 0 10px 30px rgba(120, 60, 40, .08); display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.badges b { font-size: 46px; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; color: var(--red); }
+.badges span { margin-top: 10px; font-size: 27px; font-weight: 500; color: var(--ink); }
 
 .s02 { background: var(--blush); }
 .s02 h2 { font-size: 54px; margin-bottom: 44px; }
@@ -49,7 +48,9 @@ h2 { font-size: 56px; }
 .s03 .txt + .txt { margin-top: 34px; }
 .s03 em { font-style: normal; font-weight: 600; color: var(--red); }
 .s03 .propose { margin-top: 110px; font-size: 42px; font-weight: 600; line-height: 1.5; letter-spacing: -.03em; color: var(--ink); }
-.s03 .slogan { margin-top: 56px; font-size: 26px; line-height: 1.8; color: var(--sub); }
+.s03 .more { margin-top: 40px; }
+.s03 .more em { font-weight: 700; }
+.s03 .slogan { margin-top: 100px; font-size: 26px; line-height: 1.8; color: var(--sub); }
 .s03 .slogan span { display: block; font-weight: 600; letter-spacing: .16em; color: var(--red); }
 
 .s04 { background: var(--cream); padding: 140px 0 110px; }
@@ -95,9 +96,18 @@ h2 { font-size: 56px; }
 .sats li { width: 320px; height: 320px; padding: 0 30px; border-radius: 50%; border: 2px solid var(--pink); background: var(--cream); display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .sats b { font-size: 30px; font-weight: 700; line-height: 1.35; letter-spacing: -.02em; color: var(--red); }
 .sats span { margin-top: 14px; font-size: 27px; line-height: 1.45; color: var(--sub); }
-.patent { display: flex; justify-content: flex-end; align-items: center; gap: 30px; margin: 56px 80px 0; }
-.patent img { width: 150px; height: auto; border: 1px solid var(--line); background: #fff; box-shadow: 0 8px 24px rgba(42, 26, 29, .1); }
-.patent p { font-size: 30px; font-weight: 700; color: var(--ink); }
+.pat-card { display: flex; align-items: center; gap: 52px; width: 820px; margin: 76px auto 0; padding: 48px 56px; border-radius: 28px; background: #FFF6F7; border: 1px solid rgba(245, 126, 182, .28); box-shadow: 0 14px 40px rgba(200, 16, 46, .07); text-align: left; }
+.pat-card img { width: 196px; height: auto; flex: none; border: 1px solid var(--line); background: #fff; box-shadow: 0 10px 26px rgba(42, 26, 29, .12); }
+.pat-card .pill { display: inline-block; padding: 7px 20px 8px; border-radius: 999px; background: var(--red); color: #fff; font-size: 24px; font-weight: 700; letter-spacing: .01em; }
+.pat-card .no { margin-top: 18px; font-size: 58px; font-weight: 800; line-height: 1.15; letter-spacing: -.03em; color: var(--ink); }
+.pat-card .desc { margin-top: 18px; font-size: 28px; line-height: 1.62; color: var(--sub); }
+.pat-card .desc em { font-style: normal; font-weight: 700; color: var(--red); }
+.design { list-style: none; display: flex; justify-content: center; gap: 36px; margin-top: 84px; }
+.design li { width: 260px; display: flex; flex-direction: column; align-items: center; }
+.design i { display: flex; align-items: center; justify-content: center; width: 146px; height: 146px; border-radius: 50%; border: 2px solid var(--pink); background: var(--cream); }
+.design svg { width: 78px; height: 78px; fill: none; stroke: var(--red); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.design svg circle { fill: var(--red); stroke: none; }
+.design span { margin-top: 26px; font-size: 28px; font-weight: 700; line-height: 1.45; letter-spacing: -.02em; color: var(--ink); }
 
 .s07 { background: var(--red); }
 .s07 .lab { color: var(--cream); }
