@@ -1,0 +1,43 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font-body);color:#1d1a1a;background:#fff;line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+header,main,footer{max-width:1280px;margin:0 auto;padding:0 32px}
+header{padding-top:64px}
+header img{width:132px}
+h1{margin-top:28px;font-size:34px;font-weight:600;line-height:1.3;letter-spacing:-.02em}
+header p{margin-top:10px;font-size:17px;color:#5a5453}
+section{margin-top:72px}
+h2{font-size:22px;font-weight:600;line-height:1.4;letter-spacing:-.01em}
+.desc{margin-top:4px;font-size:16px;color:#5a5453}
+.row{display:flex;gap:20px;margin-top:22px;align-items:flex-start}
+.row figure{flex:var(--r,1) 1 0;min-width:0}
+.ph{display:block;background:#efedea}
+.ph:focus-visible,figcaption a:focus-visible{outline:2px solid #a9142f;outline-offset:3px}
+figcaption{margin-top:12px;font-size:15px}
+figcaption b,figcaption span,figcaption a{display:block}
+figcaption b{font-weight:600}
+figcaption span{color:#5a5453}
+figcaption a{width:fit-content;margin-top:4px;padding:4px 0;text-underline-offset:4px;text-decoration-color:#c9b9b9}
+figcaption a:hover{text-decoration-color:currentColor}
+figcaption i{margin-left:4px;font-style:normal;font-size:14px;color:#6f6867}
+.lead,.n4{flex-wrap:wrap;row-gap:40px}
+.lead figure:first-child{flex:0 0 100%}
+.n4 figure{flex:0 0 calc(50% - 10px)}
+.cut figure{flex:1 1 0}
+.cut .ph{display:flex;align-items:center;justify-content:center;height:560px;padding:40px;background:#f1efec}
+.cut img{width:auto;height:100%;max-width:100%;object-fit:contain}
+footer{margin-top:88px;padding-top:24px;padding-bottom:64px;font-size:14px;color:#5a5453}
+@media (max-width:640px){
+  header,main,footer{padding-left:20px;padding-right:20px}
+  header{padding-top:40px}
+  header img{width:108px}
+  h1{margin-top:20px;font-size:26px}
+  header p,.desc{font-size:16px}
+  section{margin-top:56px}
+  h2{font-size:20px}
+  .row{flex-direction:column;flex-wrap:nowrap;gap:32px}
+  .row figure,.n4 figure,.lead figure:first-child{flex:none;width:100%}
+  .cut .ph{height:440px;padding:28px}
+  footer{margin-top:64px}
+}
