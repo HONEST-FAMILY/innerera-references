@@ -25,6 +25,7 @@ figcaption i{margin-left:4px;font-style:normal;font-size:14px;color:#6f6867}
 .lead figure:first-child{flex:0 0 100%}
 .n4 figure{flex:0 0 calc(50% - 10px)}
 .cut figure{flex:1 1 0}
+.cut + .cut{margin-top:40px}
 .cut .ph{display:flex;align-items:center;justify-content:center;height:560px;padding:40px;background:#f1efec}
 .cut img{width:auto;height:100%;max-width:100%;object-fit:contain}
 footer{margin-top:88px;padding-top:24px;padding-bottom:64px;font-size:14px;color:#5a5453}
@@ -39,5 +40,6 @@ footer{margin-top:88px;padding-top:24px;padding-bottom:64px;font-size:14px;color
   .row{flex-direction:column;flex-wrap:nowrap;gap:32px}
   .row figure,.n4 figure,.lead figure:first-child{flex:none;width:100%}
   .cut .ph{height:440px;padding:28px}
+  .cut + .cut{margin-top:32px}
   footer{margin-top:64px}
 }
