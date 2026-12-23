@@ -47,7 +47,6 @@ h2 { font-size: 56px; }
 .s03 .key { margin-top: 34px; font-size: 56px; font-weight: 700; line-height: 1.35; letter-spacing: -.03em; color: var(--red); }
 .s03 .txt { font-size: 30px; line-height: 1.7; }
 .s03 .key + .txt { margin-top: 34px; }
-.s03 .txt + .txt { margin-top: 40px; }
 .stat { width: 880px; margin: 64px auto 0; padding: 58px 40px 65px; border-radius: 28px; background: #fff; }
 .stat .fig { font-size: 60px; font-weight: 700; line-height: 1.25; letter-spacing: -.03em; color: var(--red); }
 .stat .ppl { display: block; width: 592px; height: 44px; margin: 34px auto 36px; fill: none; stroke-width: 3.6; stroke-linecap: round; }
@@ -55,9 +54,7 @@ h2 { font-size: 56px; }
 .stat .off { stroke: #E6CDD2; }
 .stat .cap { font-size: 31px; font-weight: 700; line-height: 1.5; letter-spacing: -.02em; color: var(--ink); }
 .stat .src { margin-top: 24px; font-size: 24px; color: var(--sub); }
-.beyond { width: 880px; margin: 80px auto 76px; padding: 84px 0 80px; border-top: 1px solid rgba(42, 26, 29, .2); border-bottom: 1px solid rgba(42, 26, 29, .2); }
-.s03 .beyond .key { font-size: 42px; }
-.one { width: 880px; margin: 76px auto 0; padding: 70px 60px 76px; border-radius: 28px; background: var(--red); color: var(--cream); }
+.one { width: 880px; margin: 40px auto 0; padding: 70px 60px 76px; border-radius: 28px; background: var(--red); color: var(--cream); }
 .one .say { padding-bottom: 56px; border-bottom: 1px solid rgba(241, 230, 178, .5); font-size: 54px; font-weight: 700; line-height: 1.36; letter-spacing: -.03em; }
 .one .aio { margin-top: 56px; font-size: 54px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; }
 .one .ing { margin-top: 26px; font-size: 30px; font-weight: 500; line-height: 1.6; color: #fff; }
@@ -177,6 +174,9 @@ h2 { font-size: 56px; }
 .faq dt { display: flex; gap: 18px; font-size: 30px; font-weight: 700; line-height: 1.5; color: var(--ink); }
 .faq dt b { flex: none; font-family: var(--serif); font-weight: 600; color: var(--red); }
 .faq dd { margin-top: 14px; padding-left: 44px; font-size: 26px; line-height: 1.75; color: var(--sub); }
+
+.s13 { padding: 0; }
+.s13 img { width: 1000px; height: 2100px; }
 
 .s12 { background: linear-gradient(180deg, var(--red) 0%, var(--red-deep) 100%); padding: 180px 60px 160px; }
 .s12 h2 { font-size: 64px; color: #fff; }
